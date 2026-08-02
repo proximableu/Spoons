@@ -1,0 +1,45 @@
+# spoon_config.yaml
+categories:
+  commuting:
+    base_cost: 1
+    rush_hour_cost: 2
+    description: "Public transit, driving, traveling between locations, carpooling"
+  work:
+    base_cost: 3
+    description: "Employment tasks, coding for job, meetings, focused work sessions"
+  social:
+    base_cost: 1.5
+    description: "Interacting with others, phone calls, social gatherings, lunch in noisy environment"
+  chore:
+    base_cost: 1
+    description: "Cooking, cleaning, laundry, grocery shopping, home maintenance"
+  morning_routine:
+    base_cost: 1
+    description: "Waking up, showering, dressing, breakfast, hygiene"
+  autistic:
+    base_cost: 1
+    description: "Rumination, anxiety, context switching, task transition, unexpected change, executive dysfunction, initiation barrier"
+  recovery:
+    base_cost: -1.5
+    description: "Napping, sensory isolation, time alone, special interest, walking, rest"
+
+friction_modifiers:
+  high_stress: 1.3
+  interruption_while_on_task: 1.6
+  multitasking: 1.2
+  crowded_environment: 1.33
+  physical_pain: 1.4
+  time_pressure: 1.2
+  sensory_overload: 1.5
+  social_confusion: 1.5
+  masking_required: 1.4
+  unexpected_routine_change: 1.33
+  task_initiation: 1.5
+
+  special_interest_flow: 0.7
+  quiet_sensory_environment: 0.8
+  time_alone: 0.5
+
+defaults:
+  base_capacity: 12
+  recovery_cap_percentage: 0.8
